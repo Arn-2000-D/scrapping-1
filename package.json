@@ -1,0 +1,22 @@
+{
+  "name": "autotrader-scraper",
+  "version": "1.0.0",
+  "description": "AutoTrader private seller scraper with engagement features",
+  "main": "scraper.js",
+  "scripts": {
+    "auth": "node auth.js",
+    "scrape": "node scraper.js",
+    "start": "npm run auth && npm run scrape",
+    "workflow": "node run.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-extra-plugin-anonymize-ua": "^2.4.6",
+    "puppeteer-extra-plugin-adblocker": "^2.13.6"
+  },
+  "keywords": ["autotrader", "scraping", "puppeteer", "automation"],
+  "author": "Your Name",
+  "license": "MIT"
+}
